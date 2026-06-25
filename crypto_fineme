@@ -1,0 +1,24 @@
+# Student Grade Calculator
+
+name = input("Enter student name: ")
+
+math = float(input("Enter Math score: "))
+science = float(input("Enter Science score: "))
+english = float(input("Enter English score: "))
+
+average = (math + science + english) / 3
+
+if average >= 90:
+    grade = "A"
+elif average >= 80:
+    grade = "B"
+elif average >= 70:
+    grade = "C"
+elif average >= 60:
+    grade = "D"
+else:
+    grade = "F"
+
+print("\nStudent:", name)
+print("Average Score:", round(average, 2))
+print("Grade:", grade)
